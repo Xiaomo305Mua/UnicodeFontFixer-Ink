@@ -16,7 +16,6 @@
 ## 效果对比
 
 | 关闭 | 开启 |
-|--|--|
  <img src="resources/OFF_zh.png" width="400"> | <img src="resources/ON_zh.png" width="400"> |
 
 ## 开源协议
