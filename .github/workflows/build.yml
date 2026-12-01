@@ -43,7 +43,7 @@ jobs:
           if [[ "${GITHUB_REF}" == refs/tags/* ]]; then
             VERSION="${GITHUB_REF#refs/tags/}"
           else
-            VERSION=$(gh release view --repo "${{ github.repository }}" --json tagName -q .tagName 2>/dev/null || echo "305")
+            VERSION=$(gh release view --repo "${{ github.repository }}" --json tagName -q .tagName 2>/dev/null || echo "305-Ink")
             [[ -z "$VERSION" ]] && VERSION="305-Ink"
           fi
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
